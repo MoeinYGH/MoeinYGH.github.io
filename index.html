@@ -97,7 +97,7 @@ table { border-radius:8px; overflow:hidden }
 </head>
 <body id="top">
 <header><nav aria-label="Page sections">
-<a href="#home" aria-current="location">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#activities">Activities</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
+<a href="#home" aria-current="location">Home</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#activities">Activities</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
 </nav></header>
 <main>
 <aside aria-label="Profile">
@@ -110,8 +110,14 @@ table { border-radius:8px; overflow:hidden }
 <section id="home"><h2>About me</h2><p>I study computer engineering at Shiraz University. My research asks how accurately we can recover an ECG signal from an image of the trace. I also work on GPU programming and processor design.</p></section>
 <section id="research"><h2>Research</h2>
 <details open><summary>ECG image digitization</summary><p>We identify the lead layout, separate the traces from the page, and reconstruct each signal. In our evaluation, the RMS error fell from 92.27 μV in prior work to 48.58 μV. <a href="#publications">Conference paper</a></p></details>
-<details><summary>GPU programming</summary><p>I co-developed a convolutional neural network with handwritten CUDA kernels and profiled its training on MNIST. <a href="https://github.com/MoeinYGH/CNN-CUDA">Code and benchmarks</a></p></details>
-<details><summary>Computer architecture</summary><p>I designed a five-stage MIPS processor in Verilog and tested how its pipeline handles dependent instructions and cache misses. <a href="https://github.com/MoeinYGH/Pipelined-MIPS-Processor">Processor design</a></p></details>
+</section>
+<section id="projects"><h2>Selected Projects</h2>
+<ul>
+<li><a href="https://github.com/MoeinYGH/CNN-CUDA">CNN Implementation from Scratch Using CUDA</a><br>I co-developed a LeNet-style network with handwritten forward and backward kernels and profiled its training on MNIST.</li>
+<li><a href="https://github.com/MoeinYGH/Smart-Safe-Atmega32">Smart Safe with Remote Alert</a><br>I wrote firmware for two ATmega32 controllers that link a keypad-operated safe to a remote alarm and log tamper events.</li>
+<li><a href="https://github.com/MoeinYGH/Bank-Database">Bank Management System</a><br>I built a Python desktop interface and a PostgreSQL database for accounts, loans, and payments, with atomic transfers and an audit log.</li>
+<li><a href="https://github.com/MoeinYGH/Pipelined-MIPS-Processor">Pipelined MIPS Processor Design in Verilog</a><br>I designed a five-stage, 32-bit processor with two cache levels and tested how it handles data and control hazards.</li>
+</ul>
 </section>
 <section id="teaching"><h2>Teaching</h2><p>Teaching assistant at Shiraz University.</p>
 <table><thead><tr><th scope="col">Course</th><th scope="col">Term</th></tr></thead><tbody>
