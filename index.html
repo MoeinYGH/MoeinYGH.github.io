@@ -52,38 +52,8 @@ h1 { margin:0; font-size:1.22rem; letter-spacing:.045em; text-transform:uppercas
 .portrait b { font:italic 56px Georgia,serif; color:#e3d6f9 }
 img.portrait { width:calc(100% - 36px); object-fit:cover }
 .profile-links { padding:12px 18px 18px; display:grid }
-.profile-links a { display:flex; justify-content:space-between; padding:8px 1px; border-bottom:1px solid var(--line); text-decoration:none }
-.profile-links a:hover { text-decoration:underline }
-.profile-links a { align-items:center }
-.link-arrow {
-  position:relative;
-  flex:0 0 .8em;
-  width:.8em;
-  height:.8em;
-  margin-left:.4em;
-  color:inherit;
-}
-.link-arrow::before {
-  content:"";
-  position:absolute;
-  top:.12em;
-  right:.12em;
-  width:.37em;
-  height:.37em;
-  border-top:1.5px solid currentColor;
-  border-right:1.5px solid currentColor;
-}
-.link-arrow::after {
-  content:"";
-  position:absolute;
-  top:.15em;
-  right:.19em;
-  width:1.5px;
-  height:.61em;
-  background:currentColor;
-  transform:rotate(45deg);
-  transform-origin:50% 0;
-}
+.profile-links a { display:block; padding:8px 1px; border-bottom:1px solid var(--line); text-underline-offset:.22em }
+.profile-links a:hover { text-decoration-thickness:2px }
 section { padding:22px 26px; margin:0 0 16px }
 h2 { font-size:1rem; letter-spacing:.075em; text-transform:uppercase; margin:0 0 14px; display:flex; align-items:center; gap:10px }
 h2::before { content:""; width:4px; height:18px; background:var(--accent); border-radius:2px }
@@ -159,7 +129,7 @@ table { border-radius:8px; overflow:hidden }
 <div class="identity"><h1>Moein Yeganeh</h1><p>Computer Engineering Undergraduate<br>Shiraz University</p></div>
 <!-- Replace this placeholder with <img class="portrait" src="portrait.jpg" alt="Moein Yeganeh">. -->
 <img class="portrait" src="portrait.jpg" alt="Moein Yeganeh" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="portrait" hidden><b aria-hidden="true">MY</b>Portrait placeholder</div>
-<div class="profile-links"><a href="mailto:moeinyeganehiran1384@gmail.com">Email <span class="link-arrow" aria-hidden="true"></span></a><a href="https://github.com/MoeinYGH">GitHub <span class="link-arrow" aria-hidden="true"></span></a><a href="https://www.linkedin.com/in/moein-yeganeh">LinkedIn <span class="link-arrow" aria-hidden="true"></span></a></div>
+<div class="profile-links"><a href="mailto:moeinyeganehiran1384@gmail.com">Email</a><a href="https://github.com/MoeinYGH">GitHub</a><a href="https://www.linkedin.com/in/moein-yeganeh">LinkedIn</a></div>
 </aside>
 <div>
 <section id="home"><h2>About me</h2><p>I study computer engineering at Shiraz University. My research asks how accurately we can recover an ECG signal from an image of the trace. I also work on GPU programming and processor design.</p></section>
